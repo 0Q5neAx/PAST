@@ -2,6 +2,12 @@
 
 Pathology–spatial transcriptomics (ST) cross-modal alignment and Mixture-of-Experts (MoE) fusion framework for ROI-level and WSI-level subtyping, survival analysis, and retrieval.
 
+## Architecture
+
+<p align="center">
+  <img src="assets/past_arch.png" alt="PAST Architecture" width="95%">
+</p>
+
 ## Overview
 
 The pipeline consists of two main stages:
@@ -32,6 +38,8 @@ Supported pathology feature extractors (`--extractor`):
 ├── evaluation.py                # WSI-level evaluation
 ├── roi_retrieval.py             # k-NN ROI retrieval evaluation
 ├── datasets.py                  # Dataset definitions (ROIDataset, WSIDataset, SurvivalDataset)
+├── assets/
+│   └── past_arch.png            # Architecture diagram
 ├── models/
 │   ├── align_model.py           # AlignModel (image & ST projection encoders)
 │   ├── fusion.py                # MoEFusion module
